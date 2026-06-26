@@ -29,8 +29,8 @@ function Register() {
   });
   const url =
     role === "admin"
-      ? "https://ecomflask.duckdns.org/api/admin/register"
-      : "https://ecomflask.duckdns.org/api/user/register";
+      ? "https://buyroute.duckdns.org/api/admin/register"
+      : "https://buyroute.duckdns.org/api/user/register";
 
   const payload =
     role === "admin"
@@ -83,8 +83,8 @@ function Register() {
   try {
     const url =
       role === "admin"
-        ? "https://ecomflask.duckdns.org/api/admin/register"
-        : "https://ecomflask.duckdns.org/api/user/register";
+        ? "https://buyroute.duckdns.org/api/admin/register"
+        : "https://buyroute.duckdns.org/api/user/register";
 
     const payload =
       role === "admin"

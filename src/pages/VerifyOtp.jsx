@@ -37,8 +37,8 @@ if (!tokenFromRegister) {
   try {
     const url =
       role === "admin"
-        ? "https://ecomflask.duckdns.org/api/admin/verify-otp"
-        : "https://ecomflask.duckdns.org/api/user/verify-otp";
+        ? "https://buyroute.duckdns.org/api/admin/verify-otp"
+        : "https://buyroute.duckdns.org/api/user/verify-otp";
 
     const payload = {
       otp: otpData.otp,

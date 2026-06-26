@@ -55,8 +55,8 @@ function Login() {
     try {
       const url =
         role === "admin"
-          ? "https://ecomflask.duckdns.org/api/admin/login"
-          : "https://ecomflask.duckdns.org/api/user/login";
+          ? "https://buyroute.duckdns.org/api/admin/login"
+          : "https://buyroute.duckdns.org/api/user/login";
 
       const payload =
         role === "admin"
@@ -364,5 +364,4 @@ if (role === "admin") {
     </>
   );
 }
-
 export default Login;

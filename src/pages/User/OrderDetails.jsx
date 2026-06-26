@@ -15,7 +15,7 @@ function OrderDetails() {
   async function fetchOrder() {
     try {
       const res = await axios.get(
-        `https://ecomflask.duckdns.org/api/orders/${orderid}`,
+        `https://buyroute.duckdns.org/api/orders/${orderid}`,
         {
           withCredentials: true
         }

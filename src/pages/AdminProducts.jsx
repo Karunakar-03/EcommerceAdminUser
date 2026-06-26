@@ -11,7 +11,7 @@ function AdminProducts() {
     try {
 
       const res = await axios.get(
-        "https://ecomflask.duckdns.org/api/admin/items",
+        "https://buyroute.duckdns.org/api/admin/items",
         {
           withCredentials: true
         }
@@ -29,7 +29,7 @@ function AdminProducts() {
     try {
 
       const res = await axios.delete(
-        `https://ecomflask.duckdns.org/api/admin/delete-item/${id}`,
+        `https://buyroute.duckdns.org/api/admin/delete-item/${id}`,
         {
           withCredentials: true
         }
